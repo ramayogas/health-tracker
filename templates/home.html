@@ -1,0 +1,9 @@
+<form method="POST">
+    <input name="mass" placeholder="Berat (kg)">
+    <input name="height" placeholder="Tinggi (m)">
+    <button type="submit">Hitung</button>
+</form>
+
+{% if result_bmi %}
+    <p>BMI: {{ result_bmi.bmi }}</p>
+{% endif %}
